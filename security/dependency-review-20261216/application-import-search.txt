@@ -1,0 +1,2 @@
+Tracked application source import search only; does not prove transitive input reachability.
+No direct semver import found in searched application paths.

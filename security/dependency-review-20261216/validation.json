@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-16",
+  "advisory": "GHSA-rfgr-cjwv-66j6",
+  "severity": "medium",
+  "lock_sha256": "8644fde6f813bdb5e1cc1320498461bf96bb107426b253ab8c0cedd1b4c14ead",
+  "range_checks": [
+    {
+      "installed_path": "node_modules/semver",
+      "version": "7.8.6",
+      "range_regression": "passed",
+      "timing_ms": "v 4.868374999999986\n= 2.2403750000000002"
+    },
+    {
+      "installed_path": "node_modules/eslint-plugin-react/node_modules/semver",
+      "version": "6.3.2",
+      "range_regression": "passed",
+      "timing_ms": "v 2.1885000000000012\n= 2.1681670000000004"
+    },
+    {
+      "installed_path": "node_modules/eslint-plugin-jsx-a11y/node_modules/semver",
+      "version": "6.3.2",
+      "range_regression": "passed",
+      "timing_ms": "v 2.4278750000000002\n= 2.2571249999999985"
+    },
+    {
+      "installed_path": "node_modules/eslint-plugin-import/node_modules/semver",
+      "version": "6.3.2",
+      "range_regression": "passed",
+      "timing_ms": "v 2.301083000000002\n= 2.9239999999999995"
+    }
+  ],
+  "build": "passed",
+  "scope": "local synthetic parser checks and frontend build; no deployed integration; exploitable application input path not established",
+  "rollback": "revert lock change reintroduces advisory match"
+}
