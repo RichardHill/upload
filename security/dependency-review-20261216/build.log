@@ -1,0 +1,34 @@
+
+> upload@0.1.0 build
+> next build
+
+ ⚠ Disabling SWC Minifer will not be an option in the next major version. Please report any issues you may be experiencing to https://github.com/vercel/next.js/issues
+  ▲ Next.js 14.2.35
+  - Environments: .env
+
+   Creating an optimized production build ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (193kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/5) ...
+   Generating static pages (1/5) 
+   Generating static pages (2/5) 
+   Generating static pages (3/5) 
+ ✓ Generating static pages (5/5)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ƒ /                                    60.3 kB         179 kB
+└ ƒ /_not-found                          905 B          88.9 kB
++ First Load JS shared by all            87.9 kB
+  ├ chunks/117-a45d7ec72ba41ba6.js       32 kB
+  ├ chunks/fd9d1056-2084b62c680baf80.js  54 kB
+  └ other shared chunks (total)          2.01 kB
+
+
+ƒ Middleware                             79.3 kB
+
+ƒ  (Dynamic)  server-rendered on demand
+

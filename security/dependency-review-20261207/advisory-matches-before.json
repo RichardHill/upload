@@ -1,0 +1,297 @@
+{
+  "scope": "package/version matches only; aliases may duplicate issues",
+  "matches": [
+    {
+      "ecosystem": "npm",
+      "name": "@babel/runtime",
+      "version": "7.23.2",
+      "ids": [
+        "GHSA-968p-4wvh-cqc8"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@clerk/clerk-react",
+      "version": "5.25.2",
+      "ids": [
+        "GHSA-w24r-5266-9c3c"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@clerk/nextjs",
+      "version": "6.12.9",
+      "ids": [
+        "GHSA-9mp4-77wg-rwx9",
+        "GHSA-vqx2-fgx2-5wq9",
+        "GHSA-w24r-5266-9c3c"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@clerk/shared",
+      "version": "3.2.0",
+      "ids": [
+        "GHSA-vqx2-fgx2-5wq9",
+        "GHSA-w24r-5266-9c3c"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ajv",
+      "version": "6.12.6",
+      "ids": [
+        "GHSA-2g4f-4pwh-qvx6"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "brace-expansion",
+      "version": "1.1.11",
+      "ids": [
+        "GHSA-3jxr-9vmj-r5cp",
+        "GHSA-6j4f-fj2g-mc7p",
+        "GHSA-f886-m6hf-6m8v",
+        "GHSA-mh99-v99m-4gvg",
+        "GHSA-q2hr-2g5m-vwhr",
+        "GHSA-qhr7-859c-m2p7",
+        "GHSA-rgw5-rvv9-x895",
+        "GHSA-v6h2-p8h4-qcjw"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "brace-expansion",
+      "version": "2.0.1",
+      "ids": [
+        "GHSA-3jxr-9vmj-r5cp",
+        "GHSA-6j4f-fj2g-mc7p",
+        "GHSA-f886-m6hf-6m8v",
+        "GHSA-mh99-v99m-4gvg",
+        "GHSA-q2hr-2g5m-vwhr",
+        "GHSA-qhr7-859c-m2p7",
+        "GHSA-rgw5-rvv9-x895",
+        "GHSA-v6h2-p8h4-qcjw"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "braces",
+      "version": "3.0.2",
+      "ids": [
+        "GHSA-grv7-fg5c-xmjg"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "browserslist",
+      "version": "4.22.1",
+      "ids": [
+        "GHSA-73wf-gq98-2v4g",
+        "GHSA-c83g-rgw3-j3cx"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "cross-spawn",
+      "version": "7.0.6",
+      "ids": [
+        "GHSA-ghv9-86vm-4v8m",
+        "GHSA-m6qr-m48x-3xhh",
+        "GHSA-w3gc-668g-rf8f"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "flatted",
+      "version": "3.2.9",
+      "ids": [
+        "GHSA-25h7-pfq9-p65f",
+        "GHSA-rf6f-7fwh-wjgh"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "glob",
+      "version": "10.3.10",
+      "ids": [
+        "GHSA-3g3m-2fjr-6pw4",
+        "GHSA-5j98-mcp5-4vw2",
+        "GHSA-c6wh-w8c3-cv3g"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "glob",
+      "version": "7.1.6",
+      "ids": [
+        "GHSA-c6wh-w8c3-cv3g"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "glob",
+      "version": "7.1.7",
+      "ids": [
+        "GHSA-c6wh-w8c3-cv3g"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "js-cookie",
+      "version": "3.0.5",
+      "ids": [
+        "GHSA-qjx8-664m-686j"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "js-yaml",
+      "version": "4.1.0",
+      "ids": [
+        "GHSA-2883-xcg3-v3hh",
+        "GHSA-52cp-r559-cp3m",
+        "GHSA-5p4m-2wfm-xmqj",
+        "GHSA-h67p-54hq-rp68",
+        "GHSA-mh29-5h37-fv8m"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromatch",
+      "version": "4.0.5",
+      "ids": [
+        "GHSA-952p-6rrq-rcjv"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "minimatch",
+      "version": "3.1.2",
+      "ids": [
+        "GHSA-23c5-xmqv-rm74",
+        "GHSA-3ppc-4f35-3m26",
+        "GHSA-7r86-cg39-jmmj"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "minimatch",
+      "version": "9.0.5",
+      "ids": [
+        "GHSA-23c5-xmqv-rm74",
+        "GHSA-3ppc-4f35-3m26",
+        "GHSA-7r86-cg39-jmmj",
+        "GHSA-c859-jr93-m5j4",
+        "GHSA-g3hv-75wg-m249"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "nanoid",
+      "version": "3.3.6",
+      "ids": [
+        "GHSA-28wg-ghj8-5hjv",
+        "GHSA-2v37-7h3g-55p8",
+        "GHSA-mwcw-c2x4-8c55",
+        "GHSA-xwg4-73v4-xw9w"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "next",
+      "version": "14.2.25",
+      "ids": [
+        "GHSA-223j-4rm8-mrmf",
+        "GHSA-2464-fhr4-w9xw",
+        "GHSA-2xp9-vwfh-vxw4",
+        "GHSA-36qx-fr4f-26g5",
+        "GHSA-3g8h-86w9-wvmq",
+        "GHSA-3h52-269p-cp9r",
+        "GHSA-3x4c-7xq6-9pq8",
+        "GHSA-4342-x723-ch2f",
+        "GHSA-4633-3j49-mh5q",
+        "GHSA-4c39-4ccg-62r3",
+        "GHSA-5j59-xgg2-r9c4",
+        "GHSA-68g3-v927-f742",
+        "GHSA-89xv-2m56-2m9x",
+        "GHSA-8h8q-6873-q5fj",
+        "GHSA-955p-x3mx-jcvp",
+        "GHSA-9g9p-9gw9-jx7f",
+        "GHSA-c4j6-fc7j-m34r",
+        "GHSA-ffhc-5mcf-pf4q",
+        "GHSA-g5qg-72qw-gw5v",
+        "GHSA-ggv3-7p47-pfv8",
+        "GHSA-gx5p-jg67-6x7h",
+        "GHSA-h25m-26qc-wcjf",
+        "GHSA-h64f-5h5j-jqjh",
+        "GHSA-m99w-x7hq-7vfj",
+        "GHSA-mwv6-3258-q52c",
+        "GHSA-p293-qw3h-jr36",
+        "GHSA-p3m5-59mp-jv5r",
+        "GHSA-p9j2-gv94-2wf4",
+        "GHSA-pc58-hwjq-p385",
+        "GHSA-q4gf-8mx6-v5v3",
+        "GHSA-vfv6-92ff-j949",
+        "GHSA-wfc6-r584-vfw7",
+        "GHSA-xv57-4mr9-wg8v"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "picomatch",
+      "version": "2.3.1",
+      "ids": [
+        "GHSA-3v7f-55p6-f55p",
+        "GHSA-c2c7-rcm5-vvqj"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "postcss",
+      "version": "8.4.24",
+      "ids": [
+        "GHSA-6g55-p6wh-862q",
+        "GHSA-7fh5-64p2-3v2j",
+        "GHSA-fxqj-rqcc-2cmp",
+        "GHSA-qx2v-qp2m-jg93",
+        "GHSA-r28c-9q8g-f849"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "postcss",
+      "version": "8.4.31",
+      "ids": [
+        "GHSA-6g55-p6wh-862q",
+        "GHSA-fxqj-rqcc-2cmp",
+        "GHSA-qx2v-qp2m-jg93",
+        "GHSA-r28c-9q8g-f849"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "postcss-selector-parser",
+      "version": "6.0.13",
+      "ids": [
+        "GHSA-rj75-hqrm-r3gf"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "source-map-js",
+      "version": "1.0.2",
+      "ids": [
+        "GHSA-68fv-2mgg-jv7q"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "yaml",
+      "version": "2.3.3",
+      "ids": [
+        "GHSA-48c2-rrv3-qjmp"
+      ]
+    }
+  ]
+}

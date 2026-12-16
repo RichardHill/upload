@@ -1,0 +1,727 @@
+{
+  "scope": "Available root notices of changed resolved modules, including build tools; missing entries retained; not legal clearance",
+  "files": [
+    {
+      "ecosystem": "npm",
+      "name": "@clerk/backend",
+      "version": "2.35.0",
+      "file": "changed-notices/@clerk__backend@2.35.0__LICENSE",
+      "sha256": "629611a2fad128e60cc850d64b8770fcb251b0b55016a60802d70eeb32ee1b04"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@clerk/clerk-react",
+      "version": "5.61.12",
+      "file": "changed-notices/@clerk__clerk-react@5.61.12__LICENSE",
+      "sha256": "629611a2fad128e60cc850d64b8770fcb251b0b55016a60802d70eeb32ee1b04"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@clerk/nextjs",
+      "version": "6.39.11",
+      "file": "changed-notices/@clerk__nextjs@6.39.11__LICENSE",
+      "sha256": "629611a2fad128e60cc850d64b8770fcb251b0b55016a60802d70eeb32ee1b04"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@clerk/shared",
+      "version": "3.48.1",
+      "file": "changed-notices/@clerk__shared@3.48.1__LICENSE",
+      "sha256": "b36183cf0be2cbda03d80db9b96e5aacd2879462b15fc8e4f4e179a7c91f1ca7"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@clerk/types",
+      "version": "4.101.29",
+      "file": "changed-notices/@clerk__types@4.101.29__LICENSE",
+      "sha256": "629611a2fad128e60cc850d64b8770fcb251b0b55016a60802d70eeb32ee1b04"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@eslint-community/eslint-utils",
+      "version": "4.10.1",
+      "file": "changed-notices/@eslint-community__eslint-utils@4.10.1__LICENSE",
+      "sha256": "fcf6eabf68ca96988a6b506b4fdc6cc32535d80eb2e11c79724af5ac6f50262b"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@eslint-community/regexpp",
+      "version": "4.12.4",
+      "file": "changed-notices/@eslint-community__regexpp@4.12.4__LICENSE",
+      "sha256": "fcf6eabf68ca96988a6b506b4fdc6cc32535d80eb2e11c79724af5ac6f50262b"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@eslint/eslintrc",
+      "version": "2.1.4",
+      "file": "changed-notices/@eslint__eslintrc@2.1.4__LICENSE",
+      "sha256": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@eslint/js",
+      "version": "8.57.1",
+      "file": "changed-notices/@eslint__js@8.57.1__LICENSE",
+      "sha256": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@humanwhocodes/config-array",
+      "version": "0.13.0",
+      "file": "changed-notices/@humanwhocodes__config-array@0.13.0__LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@humanwhocodes/object-schema",
+      "version": "2.0.3",
+      "file": "changed-notices/@humanwhocodes__object-schema@2.0.3__LICENSE",
+      "sha256": "26f089652abacf7d32b21d716170db4f6f171d8a1753b453221dee0480933c80"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "version": "1.1.0",
+      "file": "changed-notices/@isaacs__nonrecursive-glob-match@1.1.0__LICENSE.md",
+      "sha256": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@typescript-eslint/eslint-plugin",
+      "version": "8.74.0",
+      "file": "changed-notices/@typescript-eslint__eslint-plugin@8.74.0__LICENSE",
+      "sha256": "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@typescript-eslint/parser",
+      "version": "8.74.0",
+      "file": "changed-notices/@typescript-eslint__parser@8.74.0__LICENSE",
+      "sha256": "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@typescript-eslint/project-service",
+      "version": "8.74.0",
+      "file": "changed-notices/@typescript-eslint__project-service@8.74.0__LICENSE",
+      "sha256": "053a75a14b7508a897466b65e12797201a06b0e9b5066d1223da72cac99601b5"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@typescript-eslint/scope-manager",
+      "version": "8.74.0",
+      "file": "changed-notices/@typescript-eslint__scope-manager@8.74.0__LICENSE",
+      "sha256": "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@typescript-eslint/tsconfig-utils",
+      "version": "8.74.0",
+      "file": "changed-notices/@typescript-eslint__tsconfig-utils@8.74.0__LICENSE",
+      "sha256": "053a75a14b7508a897466b65e12797201a06b0e9b5066d1223da72cac99601b5"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@typescript-eslint/type-utils",
+      "version": "8.74.0",
+      "file": "changed-notices/@typescript-eslint__type-utils@8.74.0__LICENSE",
+      "sha256": "f3c51ace7f159b21566d72535e84ff354505ae7ffdca835dac81fcdafbf9e879"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@typescript-eslint/types",
+      "version": "8.74.0",
+      "file": "changed-notices/@typescript-eslint__types@8.74.0__LICENSE",
+      "sha256": "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@typescript-eslint/typescript-estree",
+      "version": "8.74.0",
+      "file": "changed-notices/@typescript-eslint__typescript-estree@8.74.0__LICENSE",
+      "sha256": "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@typescript-eslint/utils",
+      "version": "8.74.0",
+      "file": "changed-notices/@typescript-eslint__utils@8.74.0__LICENSE",
+      "sha256": "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@typescript-eslint/visitor-keys",
+      "version": "8.74.0",
+      "file": "changed-notices/@typescript-eslint__visitor-keys@8.74.0__LICENSE",
+      "sha256": "2eb5c7a0bba9deb77a98c81bf6b9d3fb1c67118eebf968b6b1a787b3f8928ee0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@ungap/structured-clone",
+      "version": "1.4.0",
+      "file": "changed-notices/@ungap__structured-clone@1.4.0__LICENSE",
+      "sha256": "dc6d4961d8b6ee747231582ae9c53ce1d66bf76bc9f5a28f554c0e97210953bf"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "acorn",
+      "version": "8.19.0",
+      "file": "changed-notices/acorn@8.19.0__LICENSE",
+      "sha256": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ajv",
+      "version": "6.15.0",
+      "file": "changed-notices/ajv@6.15.0__LICENSE",
+      "sha256": "e85e131fa4ed25538ff1f4962ced1fb6f68b079bd9164a790597a0f30b8fd030"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ansi-regex",
+      "version": "6.6.0",
+      "file": "changed-notices/ansi-regex@6.6.0__license",
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ansi-styles",
+      "version": "6.2.3",
+      "file": "changed-notices/ansi-styles@6.2.3__license",
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "attr-accept",
+      "version": "2.2.5",
+      "file": "changed-notices/attr-accept@2.2.5__LICENSE",
+      "sha256": "d75a1dcd7216692931683668052a2801767bdd0ca19711633098ce87ebade863"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "balanced-match",
+      "version": "4.0.4",
+      "file": "changed-notices/balanced-match@4.0.4__LICENSE.md",
+      "sha256": "d408f38ffa3355c5faec517153295338892eb0f1ea43f57874bb23c6075979b5"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "baseline-browser-mapping",
+      "version": "2.11.42",
+      "file": "changed-notices/baseline-browser-mapping@2.11.42__LICENSE.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "brace-expansion",
+      "version": "1.1.22",
+      "file": "changed-notices/brace-expansion@1.1.22__LICENSE",
+      "sha256": "68f12f6e2c33688699249c01d8f9623c534da20aa71989c57b061b7bc1676d14"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "brace-expansion",
+      "version": "2.1.8",
+      "file": "changed-notices/brace-expansion@2.1.8__LICENSE",
+      "sha256": "68f12f6e2c33688699249c01d8f9623c534da20aa71989c57b061b7bc1676d14"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "brace-expansion",
+      "version": "5.1.4",
+      "file": "changed-notices/brace-expansion@5.1.4__LICENSE",
+      "sha256": "9c63a23124d68cd30cd316a94a1a0bca34f032786df6df69fc4b5f136bac8d2e"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "braces",
+      "version": "3.0.3",
+      "file": "changed-notices/braces@3.0.3__LICENSE",
+      "sha256": "35bdd8a44339719441900fb50fbefc5e2dca1ca662cbaed7a687de842c8b70f2"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "browserslist",
+      "version": "4.29.6",
+      "file": "changed-notices/browserslist@4.29.6__LICENSE",
+      "sha256": "21c2679a63d7699c0e644409e2f17d0adbc7a965003feb06b3ff4b833d21f722"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "caniuse-lite",
+      "version": "1.0.30001830",
+      "file": "changed-notices/caniuse-lite@1.0.30001830__LICENSE",
+      "sha256": "fd3a263fe19ed8faa9068b43abaebafc02c77897b0c6fc09abc04bb592e5f16e"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "core-util-is",
+      "version": "1.0.3",
+      "file": "changed-notices/core-util-is@1.0.3__LICENSE",
+      "sha256": "33b734d60042d0fe0c92dd1fc1e874193a1c899ec3e276a2eb935d2d0bf5b710"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "cross-spawn",
+      "version": "7.1.2",
+      "file": "changed-notices/cross-spawn@7.1.2__LICENSE",
+      "sha256": "aaa78451b6fecd1b9c4594c796c133c0e90cad100372ff8bc6de615e9ef9adf1"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "debug",
+      "version": "4.4.3",
+      "file": "changed-notices/debug@4.4.3__LICENSE",
+      "sha256": "3a61c6c96caf5c1d9b623fb9b04c822b783dfcb78aa7e49c76a3f643e6ed7f95"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "electron-to-chromium",
+      "version": "1.5.501",
+      "file": "changed-notices/electron-to-chromium@1.5.501__LICENSE",
+      "sha256": "25ba5c59dad3e0dd8f9540beaa0f0a86a10e3aec35af5fdc8e88c5f6a5c0d8c6"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "escalade",
+      "version": "3.2.0",
+      "file": "changed-notices/escalade@3.2.0__license",
+      "sha256": "9a9edad7baae52622bddf3c15b2ef8a33d2c89f2d25408ad13e8a7481c6b0c97"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "eslint",
+      "version": "8.57.1",
+      "file": "changed-notices/eslint@8.57.1__LICENSE",
+      "sha256": "3b6be04f862a077a4b97929dbf247299360824d9365f8603c263769303ace18c"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "eslint-visitor-keys",
+      "version": "5.0.1",
+      "file": "changed-notices/eslint-visitor-keys@5.0.1__LICENSE",
+      "sha256": "d8bf34ff6d190640a01e7704ad78253fc181bc128949d71273fbbaa12f33c0b4"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "fdir",
+      "version": "6.5.0",
+      "file": "changed-notices/fdir@6.5.0__LICENSE",
+      "sha256": "9a39f2aadab11a3697edd668ff2d8ad885b649737b7ab4d3bf12b34e5ada0c86"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "file-selector",
+      "version": "2.1.2",
+      "file": "changed-notices/file-selector@2.1.2__LICENSE",
+      "sha256": "01949dbb7502b2f1a424c53a043892db5e842bf6bb9201efab5d96ffeac15f1e"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "fill-range",
+      "version": "7.1.1",
+      "file": "changed-notices/fill-range@7.1.1__LICENSE",
+      "sha256": "35bdd8a44339719441900fb50fbefc5e2dca1ca662cbaed7a687de842c8b70f2"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "flat-cache",
+      "version": "3.2.0",
+      "file": "changed-notices/flat-cache@3.2.0__LICENSE",
+      "sha256": "a6a23fb76d91d98669f5ed6eb58213df594ab2d56c9e981ae021b194e3d662a7"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "flatted",
+      "version": "3.6.1",
+      "file": "changed-notices/flatted@3.6.1__LICENSE",
+      "sha256": "148718606d34f467fd08a2176bb4c1ab275f999576f779368503d8d3e3642861"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "glob",
+      "version": "7.2.3",
+      "file": "changed-notices/glob@7.2.3__LICENSE",
+      "sha256": "6236fa0b88a4a0cce3dda0367979491b2052b3c8d6b1c10b3668de083e86a7f0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "globals",
+      "version": "13.24.0",
+      "file": "changed-notices/globals@13.24.0__license",
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ignore",
+      "version": "5.3.2",
+      "file": "changed-notices/ignore@5.3.2__LICENSE-MIT",
+      "sha256": "9c94db23dc4b1e9aaee5d195668b916afc71efed54af226b66cf0ccc4389c1c0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ignore",
+      "version": "7.0.17",
+      "file": "changed-notices/ignore@7.0.17__LICENSE-MIT",
+      "sha256": "9c94db23dc4b1e9aaee5d195668b916afc71efed54af226b66cf0ccc4389c1c0"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "immediate",
+      "version": "3.0.6",
+      "file": "changed-notices/immediate@3.0.6__LICENSE.txt",
+      "sha256": "809e66de579fb7d92503848bbe6d1f348f4f6521a71e5d294fe7cc0c87a3b4ff"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "import-fresh",
+      "version": "3.3.1",
+      "file": "changed-notices/import-fresh@3.3.1__license",
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "js-cookie",
+      "version": "3.0.7",
+      "file": "changed-notices/js-cookie@3.0.7__LICENSE",
+      "sha256": "eff040f4184445a6d1f7f76d918101d631402436ff12256b924fb68e4df28a94"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "js-yaml",
+      "version": "4.3.3",
+      "file": "changed-notices/js-yaml@4.3.3__LICENSE",
+      "sha256": "a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "jszip",
+      "version": "3.10.2",
+      "file": "changed-notices/jszip@3.10.2__LICENSE.markdown",
+      "sha256": "566c953c6090b1218ca6217dd7359d45dde46581968586dc607d59a78af6a9c4"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "lie",
+      "version": "3.3.0",
+      "file": "changed-notices/lie@3.3.0__license.md",
+      "sha256": "5c81b0caa98593408b03125efa25efe622341ed87ae55561968828cd887d64a4"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "micromatch",
+      "version": "4.0.8",
+      "file": "changed-notices/micromatch@4.0.8__LICENSE",
+      "sha256": "35bdd8a44339719441900fb50fbefc5e2dca1ca662cbaed7a687de842c8b70f2"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "minimatch",
+      "version": "11.0.10",
+      "file": "changed-notices/minimatch@11.0.10__LICENSE.md",
+      "sha256": "2c7c5d22ed5a8ee968c64757710979afcd77438c48b4a265b94e615babd8a901"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "minimatch",
+      "version": "3.1.5",
+      "file": "changed-notices/minimatch@3.1.5__LICENSE",
+      "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "minimatch",
+      "version": "9.0.9",
+      "file": "changed-notices/minimatch@9.0.9__LICENSE",
+      "sha256": "d11323827fa4edeaafc437cc5b91b6971b335f0127efeeb42bf5122fe8657e8f"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "minipass",
+      "version": "7.1.3",
+      "file": "changed-notices/minipass@7.1.3__LICENSE.md",
+      "sha256": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ms",
+      "version": "2.1.3",
+      "file": "changed-notices/ms@2.1.3__license.md",
+      "sha256": "1662fae9b5314d11cf51284e2dcd1f006a354f7343f08712a730fcff9a359801"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "nanoid",
+      "version": "3.3.20",
+      "file": "changed-notices/nanoid@3.3.20__LICENSE",
+      "sha256": "da4db1480d9beea3483a2eda5c53b22238d0827d57da162b48f122e04d2d9987"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "next",
+      "version": "14.2.35",
+      "file": "changed-notices/next@14.2.35__license.md",
+      "sha256": "e4f76a7a19ef2989dd79339bd3abf8afcf1d6f065e5a10c76c19415ffd727eb3"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "node-releases",
+      "version": "2.0.67",
+      "file": "changed-notices/node-releases@2.0.67__LICENSE",
+      "sha256": "3706296ed611888111ceccc1dff4712844dea4bde0b185c82d718c3b69895abe"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "pako",
+      "version": "1.0.11",
+      "file": "changed-notices/pako@1.0.11__LICENSE",
+      "sha256": "a04665b3b2de56c66730c1f720f528175739e4104f79073614aa611da1e85539"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "file": "changed-notices/picocolors@1.1.1__LICENSE",
+      "sha256": "6582629e2979466878f6014313dcc2f3756c9616148682227ce3063dde310750"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "picomatch",
+      "version": "2.3.2",
+      "file": "changed-notices/picomatch@2.3.2__LICENSE",
+      "sha256": "d0cd141b0c322fded5dfad1d4645bb2fedfc05b7321fe1009469638190d59ef9"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "picomatch",
+      "version": "4.0.7",
+      "file": "changed-notices/picomatch@4.0.7__LICENSE",
+      "sha256": "d0cd141b0c322fded5dfad1d4645bb2fedfc05b7321fe1009469638190d59ef9"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "postcss",
+      "version": "8.5.34",
+      "file": "changed-notices/postcss@8.5.34__LICENSE",
+      "sha256": "5be1f3465bba68a626777f984878814aaf35e7ef8e9fd314d469bcf887050fb8"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "postcss-selector-parser",
+      "version": "6.1.6",
+      "file": "changed-notices/postcss-selector-parser@6.1.6__LICENSE-MIT",
+      "sha256": "2998094b38f7ace25f141fb36f334d8338f65a1812978d618b1161f4d77ae10e"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "process-nextick-args",
+      "version": "2.0.1",
+      "file": "changed-notices/process-nextick-args@2.0.1__license.md",
+      "sha256": "ecdccbcf39024f624ded480c01c0b25458e1eca8f26ecf040933865ce56d9a4f"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "react-dropzone",
+      "version": "14.4.1",
+      "file": "changed-notices/react-dropzone@14.4.1__LICENSE",
+      "sha256": "7b93b62069ec28d00cc7cf3696b5d243ad9887517f8e709dce4811747f0e2dc2"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "readable-stream",
+      "version": "2.3.8",
+      "file": "changed-notices/readable-stream@2.3.8__LICENSE",
+      "sha256": "ec62dc96da0099b87f4511736c87309335527fb7031639493e06c95728dc8c54"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "safe-buffer",
+      "version": "5.1.2",
+      "file": "changed-notices/safe-buffer@5.1.2__LICENSE",
+      "sha256": "c7cc929b57080f4b9d0c6cf57669f0463fc5b39906344dfc8d3bc43426b30eac"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "semver",
+      "version": "7.8.6",
+      "file": "changed-notices/semver@7.8.6__LICENSE",
+      "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "setimmediate",
+      "version": "1.0.5",
+      "file": "changed-notices/setimmediate@1.0.5__LICENSE.txt",
+      "sha256": "c4b4ad3a5746f1f5249a6dd90396ec519264e1bb02e01e48a6522c48a3a97cb4"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "source-map-js",
+      "version": "1.3.0",
+      "file": "changed-notices/source-map-js@1.3.0__LICENSE",
+      "sha256": "6cb0631f71c7749763fd3dd1d5bee52dd1070ec17f2edc1710079ad070bd2fbd"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "standardwebhooks",
+      "version": "1.4.2",
+      "file": "changed-notices/standardwebhooks@1.4.2__LICENSE",
+      "sha256": "7fc0e108ffa3c85ff70f06077588445b16a564da88aa4f4905dc3b3636a75536"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "string_decoder",
+      "version": "1.1.1",
+      "file": "changed-notices/string_decoder@1.1.1__LICENSE",
+      "sha256": "11f2aafb37d06b3ee5bdaf06e9811141d0da05263c316f3d627f45c20d43261b"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "strip-ansi",
+      "version": "7.2.0",
+      "file": "changed-notices/strip-ansi@7.2.0__license",
+      "sha256": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "sucrase",
+      "version": "3.35.1",
+      "file": "changed-notices/sucrase@3.35.1__LICENSE",
+      "sha256": "c43b99fc682391ced47fee2bf964bc387ab5e65ba7b626b39cd6d1facd24e6a5"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "swr",
+      "version": "2.3.4",
+      "file": "changed-notices/swr@2.3.4__LICENSE",
+      "sha256": "2eb01c9bb506815f353fc3053a396b0a4ec1b15255cdcf292a437ecc9f5e6ae2"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "file": "changed-notices/tinyglobby@0.2.17__LICENSE",
+      "sha256": "22c68811e174cbbfb3813d4135918df4f540959c14d872e601d9abe83d3cde8f"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "ts-api-utils",
+      "version": "2.5.0",
+      "file": "changed-notices/ts-api-utils@2.5.0__LICENSE.md",
+      "sha256": "76c9d5f5ea942054715c026f33f8717c9e24603196a3737b8899afa216bcbdab"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "update-browserslist-db",
+      "version": "1.4.0",
+      "file": "changed-notices/update-browserslist-db@1.4.0__LICENSE",
+      "sha256": "9877e90da14aa8c931a1f9d07cc2a20ce119106e5dab1ebb41af865266d0cd2a"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "use-sync-external-store",
+      "version": "1.7.0",
+      "file": "changed-notices/use-sync-external-store@1.7.0__LICENSE",
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "yaml",
+      "version": "2.9.1",
+      "file": "changed-notices/yaml@2.9.1__LICENSE",
+      "sha256": "5bba27375d93e9119f76c1015f7672cf9ad5f70952296e0842fb2243d6376869"
+    }
+  ],
+  "unresolved_or_non_host": [
+    {
+      "ecosystem": "npm",
+      "name": "@babel/runtime",
+      "version": "7.29.17",
+      "reason": "package source not present locally, including non-host optional packages"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@next/env",
+      "version": "14.2.35",
+      "reason": "no root licence/notice file in installed package; review manifest/upstream source"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@next/eslint-plugin-next",
+      "version": "14.2.35",
+      "reason": "no root licence/notice file in installed package; review manifest/upstream source"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@next/swc-darwin-arm64",
+      "version": "14.2.33",
+      "reason": "no root licence/notice file in installed package; review manifest/upstream source"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@next/swc-darwin-x64",
+      "version": "14.2.33",
+      "reason": "package source not present locally, including non-host optional packages"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@next/swc-linux-arm64-gnu",
+      "version": "14.2.33",
+      "reason": "package source not present locally, including non-host optional packages"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@next/swc-linux-arm64-musl",
+      "version": "14.2.33",
+      "reason": "package source not present locally, including non-host optional packages"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@next/swc-linux-x64-gnu",
+      "version": "14.2.33",
+      "reason": "package source not present locally, including non-host optional packages"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@next/swc-linux-x64-musl",
+      "version": "14.2.33",
+      "reason": "package source not present locally, including non-host optional packages"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@next/swc-win32-arm64-msvc",
+      "version": "14.2.33",
+      "reason": "package source not present locally, including non-host optional packages"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@next/swc-win32-ia32-msvc",
+      "version": "14.2.33",
+      "reason": "package source not present locally, including non-host optional packages"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@next/swc-win32-x64-msvc",
+      "version": "14.2.33",
+      "reason": "package source not present locally, including non-host optional packages"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "eslint-config-next",
+      "version": "14.2.35",
+      "reason": "no root licence/notice file in installed package; review manifest/upstream source"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "isarray",
+      "version": "1.0.0",
+      "reason": "no root licence/notice file in installed package; review manifest/upstream source"
+    },
+    {
+      "ecosystem": "npm",
+      "name": "std-env",
+      "version": "3.10.0",
+      "reason": "no root licence/notice file in installed package; review manifest/upstream source"
+    }
+  ]
+}

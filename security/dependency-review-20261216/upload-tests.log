@@ -1,0 +1,17 @@
+
+> upload@0.1.0 test:uploads
+> tsc app/orderUpload.ts --outDir .test-build --module commonjs --target es2020 --esModuleInterop --skipLibCheck && node --test tests/orderUpload.test.cjs
+
+✔ Burger King single workbook keeps its source filename and raw bytes (1.162125ms)
+✔ Burger King batches retain every workbook with its original name and content (11.611917ms)
+✔ Existing ZIP is passed through unchanged (0.660833ms)
+✔ Duplicate Burger King filenames cannot silently overwrite an order (0.855291ms)
+✔ DWP still archives even one workbook and other converters keep their filename convention (2.883959ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 132.534542

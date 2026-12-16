@@ -1,0 +1,25 @@
+{
+  "passed": [
+    "pnpm frozen install with scripts disabled",
+    "five artificial-file upload regression tests",
+    "existing Next lint",
+    "existing production build",
+    "ESLint8.57.1 lint recheck after peer alignment"
+  ],
+  "pending": [
+    "Next14 and ESLint major migration; npm reports a remaining critical Next package entry",
+    "Clerk sign-in/session and browser upload integration with dedicated test credentials",
+    "supported Node runtime/container matrix"
+  ],
+  "notes": [
+    "Next14.2.35, Clerk6.39.11, PostCSS8.5.34 and compatible transitive fixes reduce the audit backlog. This is partial remediation; Next14 remains unsupported.",
+    "Both npm and pnpm locks are updated. pnpm9.14.4 is the declared package manager. Tests use generated in-memory files, not customer workbooks."
+  ],
+  "date": "2026-12-07",
+  "status": "draft-review-integration-incomplete",
+  "baseline_commit": "f169ccb96831fb584972e6481c0fbc291c6da8d6",
+  "deployment": "none",
+  "rollback": "Revert the PR or select the previous release through the normal manual process. Reverting dependencies can reintroduce documented vulnerabilities. No schema/data migration is included.",
+  "artifacts": [],
+  "audit_scope": "Captured npm reports include meta dependencies; final static lock inventory is in candidate-inventory.json. Audit reports predate the final ESLint-only peer alignment where applicable."
+}
